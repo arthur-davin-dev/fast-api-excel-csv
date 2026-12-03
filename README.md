@@ -50,7 +50,7 @@ fast-api-excel-csv-Import-report/
 
 ```bash
 # 1. Clone the repository
-git clone <https://github.com/arthur-davin-dev/fast-api-excel-csv>
+git clone https://github.com/arthur-davin-dev/fast-api-excel-csv
 cd fast-api-excel-csv-Import-report
 
 # 2. Create and activate a virtual environment
@@ -162,4 +162,4 @@ Saves `sales.csv`.
 
 ## Author
 
-Your Name, `<arthur-davin-dev>`
+Name, `arthur-davin-dev`
